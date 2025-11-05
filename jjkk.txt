@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UnblockedHub Games</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .container { max-width: 800px; margin: 0 auto; text-align: center; }
+        .nav { margin: 20px 0; }
+        .nav a { margin: 0 10px; text-decoration: none; color: blue; }
+        .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        .game { border: 1px solid #ccc; padding: 20px; text-align: center; }
+        input[type="text"] { width: 100%; padding: 10px; margin: 20px 0; }
+        input[type="submit"] { padding: 10px 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>UnblockedHub Games</h1>
+        <div class="nav">
+            <a href="#games" onclick="showGames()">Games</a> | <a href="#proxy" onclick="showProxy()">Search Proxy</a>
+        </div>
+
+        <div id="games" style="display:none;">
+            <h2>Unblocked Games</h2>
+            <div class="games">
+                <div class="game"><a href="https://example.com/game1" target="_blank">Game 1</a></div>
+                <div class="game"><a href="https://example.com/game2" target="_blank">Game 2</a></div>
+                <div class="game"><a href="https://example.com/game3" target="_blank">Game 3</a></div>
+                <!-- Add more games up to 50 -->
+            </div>
+        </div>
+
+        <div id="proxy" style="display:none;">
+            <h2>Search Proxy</h2>
+            <form action="https://duckduckgo.com/" method="get" target="_blank">
+                <input type="text" name="q" placeholder="Search DuckDuckGo..." required>
+                <input type="submit" value="Search">
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function showGames() {
+            document.getElementById('games').style.display = 'block';
+            document.getElementById('proxy').style.display = 'none';
+        }
+
+        function showProxy() {
+            document.getElementById('proxy').style.display = 'block';
+            document.getElementById('games').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
